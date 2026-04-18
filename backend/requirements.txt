@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+sdv
+sdmetrics
+presidio-analyzer
+presidio-anonymizer
+spacy
+google-generativeai
+scikit-learn
+scipy

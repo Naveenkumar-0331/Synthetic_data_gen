@@ -1,0 +1,67 @@
+# Node & Frontend (React/Vite)
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+dist/
+dist-ssr/
+build/
+coverage/
+.eslintcache
+*.local
+
+# Python & Backend (FastAPI, ML)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+develop-eggs/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment Variables & Secrets
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+!.env.sample
+backend/storage/.env
+
+# IDEs and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project-specific paths (Uploads, Generated Data, Models)
+backend/storage/uploads/
+backend/storage/outputs/
+backend/storage/models/
+backend/storage/db/
+backend/storage/env
+backend/storage/env.example
+
